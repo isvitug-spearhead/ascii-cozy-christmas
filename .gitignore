@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Videos and GIFs you save with --save (the README images are kept)
+*.mp4
+*.gif
+!docs/*.gif
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
